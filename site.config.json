@@ -1,0 +1,19 @@
+{
+  "siteName": "Editnew News",
+  "companyName": "EditNew",
+  "companyCode": "ENNEWS",
+  "siteUrl": "https://news.editnew.ca",
+  "sectionLabel": "Stories",
+  "routePrefix": "/news/",
+  "description": "News and updates from Editnew News.",
+  "language": "en",
+  "colors": {
+    "ink": "#142b36",
+    "accent": "#247861",
+    "paper": "#f6f5f0"
+  },
+  "logoPath": "",
+  "githubOwner": "editnew-git",
+  "githubRepo": "editnew-news-site",
+  "slackChannel": "pressly_editnew-news"
+}
